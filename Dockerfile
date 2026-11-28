@@ -6,9 +6,9 @@ ADD . /work
 WORKDIR /work
 
 ARG REVISION=dev
-RUN make REVISION=${REVISION}
+RUN CGO_ENABLED=0 make REVISION=${REVISION}
 
-FROM alpine
+FROM gcr.io/distroless/static-debian13:nonroot
 COPY --from=build-env /work/bin/feed_squeezer /app/feed_squeezer
 
 ENTRYPOINT ["/app/feed_squeezer"]
