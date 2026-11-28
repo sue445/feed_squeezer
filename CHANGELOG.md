@@ -1,5 +1,11 @@
 ## Unreleased
-[full changelog](http://github.com/sue445/feed_squeezer/compare/v0.2.8...main)
+[full changelog](http://github.com/sue445/feed_squeezer/compare/v0.3.0...main)
+
+## [v0.3.0](https://github.com/sue445/feed_squeezer/releases/tag/v0.3.0)
+[full changelog](http://github.com/sue445/feed_squeezer/compare/v0.2.8...v0.3.0)
+
+* Migrate Docker image to distroless
+  * https://github.com/sue445/feed_squeezer/pull/224
 
 ## [v0.2.8](https://github.com/sue445/feed_squeezer/releases/tag/v0.2.8)
 [full changelog](http://github.com/sue445/feed_squeezer/compare/v0.2.7...v0.2.8)
